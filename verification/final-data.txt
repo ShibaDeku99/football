@@ -1,0 +1,18 @@
+
+> touchline@1.0.0 test
+> tsx --test test/*.test.ts
+
+✔ A failed primary and rate-limited secondary fall through to actual ESPN fixtures (619.902ms)
+✔ A completed match has real events and coordinates (2397.668ms)
+✔ eng.1 standings reconcile with the match log (1405.4003ms)
+✔ esp.1 standings reconcile with the match log (1139.3686ms)
+✔ ger.1 standings reconcile with the match log (1596.6777ms)
+✔ Search results resolve to the right team, player and league (2782.5691ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10297.3237

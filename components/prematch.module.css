@@ -1,0 +1,173 @@
+.panel,
+.wait {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #ccd3de;
+}
+.head,
+.head h2,
+.head div,
+.wait,
+.panel details a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.head,
+.panel details a {
+  justify-content: space-between;
+}
+.head h2,
+.panel h3 {
+  font-size: 16px;
+  color: var(--text);
+  font-weight: 750;
+}
+.panel h3 {
+  font-size: 14px;
+  margin: 16px 0 8px;
+}
+.panel button,
+.wait button {
+  font-size: 12px;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  padding: 7px 10px;
+  border-radius: 9px;
+  color: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.panel button[aria-pressed="true"],
+.caption button,
+.panel button:hover {
+  color: var(--lime);
+  border-color: #b5fb583b;
+  background: #b5fb5812;
+}
+.caption button {
+  margin-bottom: 8px;
+}
+.caption {
+  margin-top: 12px;
+  color: #a4afbf;
+  font-size: 12px;
+}
+.caption p + p {
+  margin-top: 6px;
+}
+.caption a,
+.panel summary,
+.panel details a:hover {
+  color: var(--lime);
+}
+.notes,
+.squads > div {
+  padding: 13px 15px;
+  background: linear-gradient(110deg, #b5fb5809, transparent), var(--raised);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.notes {
+  margin: 14px 0;
+}
+.notes p + p,
+.squads p {
+  margin-top: 6px;
+}
+.panel table {
+  table-layout: fixed;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+  white-space: normal;
+}
+.panel table :is(th, td) {
+  background: none;
+  position: static;
+  text-align: center;
+  padding: 9px 6px;
+  border-bottom: 1px solid var(--line);
+  white-space: normal;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.panel tr > :first-child {
+  text-align: left;
+}
+.panel tr > :last-child {
+  text-align: right;
+}
+.panel thead th:first-child,
+.home strong,
+.squads > div:first-child strong {
+  color: var(--lime);
+}
+.panel thead th:last-child,
+.away strong,
+.squads > div:last-child strong {
+  color: #76b9ff;
+}
+.panel table strong {
+  font-size: 15px;
+}
+.panel table small {
+  color: #99a7b9;
+  font-size: 11px;
+  font-weight: 500;
+}
+.compare {
+  display: block;
+}
+.panel thead th span {
+  display: inline-flex;
+  vertical-align: middle;
+  margin: 0 4px;
+}
+.squads {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.squads > div:last-child {
+  background: linear-gradient(110deg, #60a5fa0d, transparent), var(--raised);
+}
+.squads b {
+  color: #ffca75;
+}
+.panel details {
+  margin-top: 14px;
+}
+.panel summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.panel details a {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+@media (max-width: 580px) {
+  .panel {
+    padding: 14px 12px;
+  }
+  .panel table :is(th, td) {
+    padding: 8px 2px;
+    font-size: 12px;
+  }
+  .panel table small {
+    font-size: 10px;
+  }
+  .head div {
+    gap: 5px;
+  }
+  .panel button {
+    font-size: 11px;
+    padding: 8px 6px;
+  }
+  .squads {
+    grid-template-columns: 1fr;
+  }
+}

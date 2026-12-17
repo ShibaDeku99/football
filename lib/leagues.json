@@ -1,0 +1,353 @@
+[
+  {
+    "id": "eng.1",
+    "name": "Premier League",
+    "country": "England",
+    "uid": "700",
+    "logo": "/leagues/eng.1.webp"
+  },
+  {
+    "id": "uefa.champions",
+    "name": "Champions League",
+    "country": "Europe",
+    "uid": "775",
+    "logo": "/leagues/uefa.champions.webp"
+  },
+  {
+    "id": "esp.1",
+    "name": "La Liga",
+    "country": "Spain",
+    "uid": "740",
+    "logo": "/leagues/esp.1.webp"
+  },
+  {
+    "id": "ger.1",
+    "name": "Bundesliga",
+    "country": "Germany",
+    "uid": "720",
+    "logo": "/leagues/ger.1.webp"
+  },
+  {
+    "id": "ita.1",
+    "name": "Serie A",
+    "country": "Italy",
+    "uid": "730",
+    "logo": "/leagues/ita.1.webp"
+  },
+  {
+    "id": "fra.1",
+    "name": "Ligue 1",
+    "country": "France",
+    "uid": "710",
+    "logo": "/leagues/fra.1.webp"
+  },
+  {
+    "id": "uefa.europa",
+    "name": "Europa League",
+    "country": "Europe",
+    "uid": "776",
+    "logo": "/leagues/uefa.europa.webp"
+  },
+  {
+    "id": "uefa.europa.conf",
+    "name": "Conference League",
+    "country": "Europe",
+    "uid": "20296",
+    "logo": "/leagues/uefa.europa.conf.webp"
+  },
+  {
+    "id": "fifa.world",
+    "name": "FIFA World Cup",
+    "country": "World",
+    "uid": "606",
+    "logo": "/leagues/fifa.world.webp"
+  },
+  {
+    "id": "usa.1",
+    "name": "MLS",
+    "country": "USA",
+    "uid": "770",
+    "logo": "/leagues/usa.1.webp"
+  },
+  {
+    "id": "eng.2",
+    "name": "EFL Championship",
+    "country": "England",
+    "uid": "3914",
+    "logo": "/leagues/eng.2.webp"
+  },
+  {
+    "id": "eng.fa",
+    "name": "English FA Cup",
+    "country": "England",
+    "uid": "3918",
+    "logo": "/leagues/eng.fa.webp"
+  },
+  {
+    "id": "eng.league_cup",
+    "name": "Carabao Cup",
+    "country": "England",
+    "uid": "3920",
+    "logo": "/leagues/eng.league_cup.webp"
+  },
+  {
+    "id": "esp.copa_del_rey",
+    "name": "Copa del Rey",
+    "country": "Spain",
+    "uid": "3951",
+    "logo": "/leagues/esp.copa_del_rey.webp"
+  },
+  {
+    "id": "ita.coppa_italia",
+    "name": "Coppa Italia",
+    "country": "Italy",
+    "uid": "3956",
+    "logo": "/leagues/ita.coppa_italia.webp"
+  },
+  {
+    "id": "ger.dfb_pokal",
+    "name": "German Cup",
+    "country": "Germany",
+    "uid": "3954",
+    "logo": "/leagues/ger.dfb_pokal.webp"
+  },
+  {
+    "id": "fra.coupe_de_france",
+    "name": "Coupe de France",
+    "country": "France",
+    "uid": "3952",
+    "logo": "/leagues/fra.coupe_de_france.webp"
+  },
+  {
+    "id": "ned.1",
+    "name": "Eredivisie",
+    "country": "Netherlands",
+    "uid": "725",
+    "logo": "/leagues/ned.1.webp"
+  },
+  {
+    "id": "por.1",
+    "name": "Portuguese Liga",
+    "country": "Portugal",
+    "uid": "715",
+    "logo": "/leagues/por.1.webp"
+  },
+  {
+    "id": "ksa.1",
+    "name": "Saudi Pro League",
+    "country": "Saudi Arabia",
+    "uid": "21231",
+    "logo": "/leagues/ksa.1.webp"
+  },
+  {
+    "id": "tur.1",
+    "name": "Turkish Super Lig",
+    "country": "Türkiye",
+    "uid": "3946",
+    "logo": "/leagues/tur.1.webp"
+  },
+  {
+    "id": "bra.1",
+    "name": "Brazil Serie A",
+    "country": "Brazil",
+    "uid": "630",
+    "logo": "/leagues/bra.1.webp"
+  },
+  {
+    "id": "arg.1",
+    "name": "Argentine LPF",
+    "country": "Argentina",
+    "uid": "745",
+    "logo": "/leagues/arg.1.webp"
+  },
+  {
+    "id": "mex.1",
+    "name": "Liga MX",
+    "country": "Mexico",
+    "uid": "760",
+    "logo": "/leagues/mex.1.webp"
+  },
+  {
+    "id": "sco.1",
+    "name": "SPFL Premiership",
+    "country": "Scotland",
+    "uid": "735",
+    "logo": "/leagues/sco.1.webp"
+  },
+  {
+    "id": "aus.1",
+    "name": "A-League Men",
+    "country": "Australia",
+    "uid": "3906",
+    "logo": "/leagues/aus.1.webp"
+  },
+  {
+    "id": "bel.1",
+    "name": "Belgian Pro League",
+    "country": "Belgium",
+    "uid": "3901",
+    "logo": "/leagues/bel.1.webp"
+  },
+  {
+    "id": "uefa.wchampions",
+    "name": "Women's Champions League",
+    "country": "Europe",
+    "uid": "19483",
+    "logo": "/leagues/uefa.wchampions.webp"
+  },
+  {
+    "id": "eng.w.1",
+    "name": "Women's Super League",
+    "country": "England",
+    "uid": "8097",
+    "logo": "/leagues/eng.w.1.webp"
+  },
+  {
+    "id": "eng.w.league_cup",
+    "name": "WSL Players Cup",
+    "country": "England",
+    "uid": "23390"
+  },
+  {
+    "id": "fifa.intercontinental_cup",
+    "name": "Intercontinental Cup",
+    "country": "World",
+    "uid": "22902"
+  },
+  {
+    "id": "ned.cup",
+    "name": "KNVB Beker",
+    "country": "Netherlands",
+    "uid": "3957",
+    "logo": "/leagues/ned.cup.webp"
+  },
+  {
+    "id": "esp.w.1",
+    "name": "Liga F",
+    "country": "Spain",
+    "uid": "20956"
+  },
+  {
+    "id": "por.taca.portugal",
+    "name": "Taca de Portugal",
+    "country": "Portugal",
+    "uid": "20922"
+  },
+  {
+    "id": "club.friendly",
+    "name": "Club Friendly",
+    "country": "World",
+    "uid": "19834"
+  },
+  {
+    "id": "gre.1",
+    "name": "Greek Super League",
+    "country": "Greece",
+    "uid": "3955",
+    "logo": "/leagues/gre.1.webp"
+  },
+  {
+    "id": "jpn.1",
+    "name": "Japanese J1 League",
+    "country": "Japan",
+    "uid": "750",
+    "logo": "/leagues/jpn.1.webp"
+  },
+  {
+    "id": "ind.1",
+    "name": "Indian Super League",
+    "country": "India",
+    "uid": "8316",
+    "logo": "/leagues/ind.1.webp"
+  },
+  {
+    "id": "rsa.1",
+    "name": "South African Premiership",
+    "country": "South Africa",
+    "uid": "3937",
+    "logo": "/leagues/rsa.1.webp"
+  },
+  {
+    "id": "col.1",
+    "name": "Colombian Primera A",
+    "country": "Colombia",
+    "uid": "650",
+    "logo": "/leagues/col.1.webp"
+  },
+  {
+    "id": "hon.1",
+    "name": "Honduran Liga Nacional",
+    "country": "Honduras",
+    "uid": "3929",
+    "logo": "/leagues/hon.1.webp"
+  },
+  {
+    "id": "bol.ply.rel",
+    "name": "Bolivian Liga Pro/Rel",
+    "country": "Bolivia",
+    "uid": "20525"
+  },
+  {
+    "id": "crc.1",
+    "name": "Liga FPD",
+    "country": "Costa Rica",
+    "uid": "4005",
+    "logo": "/leagues/crc.1.webp"
+  },
+  {
+    "id": "eng.3",
+    "name": "EFL League One",
+    "country": "England",
+    "uid": "3915",
+    "logo": "/leagues/eng.3.webp"
+  },
+  {
+    "id": "eng.4",
+    "name": "EFL League Two",
+    "country": "England",
+    "uid": "3916",
+    "logo": "/leagues/eng.4.webp"
+  },
+  {
+    "id": "eng.5",
+    "name": "National League",
+    "country": "England",
+    "uid": "3917",
+    "logo": "/leagues/eng.5.webp"
+  },
+  {
+    "id": "sco.2",
+    "name": "SPFL Championship",
+    "country": "Scotland",
+    "uid": "3940",
+    "logo": "/leagues/sco.2.webp"
+  },
+  {
+    "id": "col.copa",
+    "name": "Copa Colombia",
+    "country": "Colombia",
+    "uid": "8313",
+    "logo": "/leagues/col.copa.webp"
+  },
+  {
+    "id": "conmebol.libertadores",
+    "name": "CONMEBOL Libertadores",
+    "country": "South America",
+    "uid": "783",
+    "logo": "/leagues/conmebol.libertadores.webp"
+  },
+  {
+    "id": "uefa.nations",
+    "name": "UEFA Nations League",
+    "country": "Europe",
+    "uid": "2395",
+    "logo": "/leagues/uefa.nations.webp"
+  },
+  {
+    "id": "fifa.friendly",
+    "name": "Men's International Friendly",
+    "country": "World",
+    "uid": "3922",
+    "logo": "/leagues/fifa.friendly.webp"
+  }
+]

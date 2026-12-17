@@ -1,0 +1,265 @@
+{
+  "train": 8950,
+  "validation": {
+    "overall": {
+      "n": 1752,
+      "baseline": {
+        "accuracy": 50.8,
+        "brier": 0.6093,
+        "logLoss": 1.02018
+      },
+      "model": {
+        "accuracy": 52.4,
+        "brier": 0.58799,
+        "logLoss": 0.98601
+      }
+    },
+    "leagues": [
+      {
+        "code": "eng.1",
+        "n": 380,
+        "baseline": {
+          "accuracy": 51.84,
+          "brier": 0.60943,
+          "logLoss": 1.01653
+        },
+        "model": {
+          "accuracy": 50.53,
+          "brier": 0.58849,
+          "logLoss": 0.98465
+        }
+      },
+      {
+        "code": "esp.1",
+        "n": 380,
+        "baseline": {
+          "accuracy": 50.53,
+          "brier": 0.59756,
+          "logLoss": 1.00571
+        },
+        "model": {
+          "accuracy": 53.68,
+          "brier": 0.57966,
+          "logLoss": 0.97634
+        }
+      },
+      {
+        "code": "ita.1",
+        "n": 380,
+        "baseline": {
+          "accuracy": 50.53,
+          "brier": 0.60585,
+          "logLoss": 1.01231
+        },
+        "model": {
+          "accuracy": 52.89,
+          "brier": 0.58692,
+          "logLoss": 0.9822
+        }
+      },
+      {
+        "code": "ger.1",
+        "n": 306,
+        "baseline": {
+          "accuracy": 47.39,
+          "brier": 0.63894,
+          "logLoss": 1.06215
+        },
+        "model": {
+          "accuracy": 49.35,
+          "brier": 0.61478,
+          "logLoss": 1.02546
+        }
+      },
+      {
+        "code": "fra.1",
+        "n": 306,
+        "baseline": {
+          "accuracy": 53.59,
+          "brier": 0.59836,
+          "logLoss": 1.01051
+        },
+        "model": {
+          "accuracy": 55.56,
+          "brier": 0.57223,
+          "logLoss": 0.96498
+        }
+      }
+    ],
+    "live": [
+      {
+        "minute": 45,
+        "n": 1751,
+        "baseline": {
+          "accuracy": 59.17,
+          "brier": 0.51264,
+          "logLoss": 0.87037
+        },
+        "model": {
+          "accuracy": 60.71,
+          "brier": 0.48832,
+          "logLoss": 0.82752
+        }
+      },
+      {
+        "minute": 60,
+        "n": 1751,
+        "baseline": {
+          "accuracy": 65.91,
+          "brier": 0.459,
+          "logLoss": 0.77961
+        },
+        "model": {
+          "accuracy": 67.33,
+          "brier": 0.42632,
+          "logLoss": 0.72224
+        }
+      },
+      {
+        "minute": 75,
+        "n": 1751,
+        "baseline": {
+          "accuracy": 79.27,
+          "brier": 0.32281,
+          "logLoss": 0.56755
+        },
+        "model": {
+          "accuracy": 79.15,
+          "brier": 0.30865,
+          "logLoss": 0.5363
+        }
+      }
+    ]
+  },
+  "test": {
+    "overall": {
+      "n": 1751,
+      "baseline": {
+        "accuracy": 48.89,
+        "brier": 0.62446,
+        "logLoss": 1.0421
+      },
+      "model": {
+        "accuracy": 51.91,
+        "brier": 0.59401,
+        "logLoss": 0.99674
+      }
+    },
+    "leagues": [
+      {
+        "code": "eng.1",
+        "n": 380,
+        "baseline": {
+          "accuracy": 47.11,
+          "brier": 0.6475,
+          "logLoss": 1.0729
+        },
+        "model": {
+          "accuracy": 48.95,
+          "brier": 0.61487,
+          "logLoss": 1.02423
+        }
+      },
+      {
+        "code": "esp.1",
+        "n": 380,
+        "baseline": {
+          "accuracy": 48.95,
+          "brier": 0.62022,
+          "logLoss": 1.04129
+        },
+        "model": {
+          "accuracy": 52.63,
+          "brier": 0.58055,
+          "logLoss": 0.97984
+        }
+      },
+      {
+        "code": "ita.1",
+        "n": 380,
+        "baseline": {
+          "accuracy": 51.05,
+          "brier": 0.61883,
+          "logLoss": 1.03517
+        },
+        "model": {
+          "accuracy": 52.63,
+          "brier": 0.59945,
+          "logLoss": 1.0034
+        }
+      },
+      {
+        "code": "ger.1",
+        "n": 306,
+        "baseline": {
+          "accuracy": 50.33,
+          "brier": 0.60157,
+          "logLoss": 1.00538
+        },
+        "model": {
+          "accuracy": 54.9,
+          "brier": 0.57667,
+          "logLoss": 0.976
+        }
+      },
+      {
+        "code": "fra.1",
+        "n": 305,
+        "baseline": {
+          "accuracy": 46.89,
+          "brier": 0.631,
+          "logLoss": 1.05022
+        },
+        "model": {
+          "accuracy": 50.82,
+          "brier": 0.59539,
+          "logLoss": 0.9961
+        }
+      }
+    ],
+    "live": [
+      {
+        "minute": 45,
+        "n": 1751,
+        "baseline": {
+          "accuracy": 61.56,
+          "brier": 0.48856,
+          "logLoss": 0.8397
+        },
+        "model": {
+          "accuracy": 62.48,
+          "brier": 0.47304,
+          "logLoss": 0.8075
+        }
+      },
+      {
+        "minute": 60,
+        "n": 1751,
+        "baseline": {
+          "accuracy": 67.45,
+          "brier": 0.44399,
+          "logLoss": 0.77222
+        },
+        "model": {
+          "accuracy": 69.22,
+          "brier": 0.41965,
+          "logLoss": 0.71986
+        }
+      },
+      {
+        "minute": 75,
+        "n": 1751,
+        "baseline": {
+          "accuracy": 76.07,
+          "brier": 0.36417,
+          "logLoss": 0.632
+        },
+        "model": {
+          "accuracy": 76.07,
+          "brier": 0.33992,
+          "logLoss": 0.58295
+        }
+      }
+    ]
+  }
+}

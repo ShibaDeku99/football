@@ -1,0 +1,52 @@
+
+Running 12 tests using 2 workers
+
+City–Bradford Enzo Maresca Michael Duff 27 ratings, 31 heatmaps, two decoded maps, unavailable player empty
+  ok  2 test\alternatives.spec.ts:15:1 › Published player ratings, coaches and full match heatmaps (5.0s)
+  ok  3 test\alternatives.spec.ts:61:1 › PPDA, high recoveries and per-player actions (1.8s)
+player {
+  season: '2026-27 English Premier League',
+  games: 12,
+  attack: { wins: 6, covered: 11 },
+  midfield: { wins: 15, covered: 10 },
+  defense: { wins: 5, covered: 10 }
+}
+team {
+  season: '2026-27 English Premier League',
+  games: 15,
+  attack: { wins: 52, covered: 15 },
+  midfield: { wins: 295, covered: 15 },
+  defense: { wins: 246, covered: 15 }
+}
+  ok  4 test\alternatives.spec.ts:74:1 › Recent ratings, match selector and possession wins by zone (4.2s)
+FPL 15 {
+  name: 'Nicolas Jackson',
+  short: 'N.Jackson',
+  club: 'Aston Villa',
+  position: 4,
+  points: 20
+}
+  ok  5 test\alternatives.spec.ts:104:1 › Latest official FPL Dream Team on mobile (2.2s)
+  ok  6 test\alternatives.spec.ts:121:1 › World Cup pressure events from StatsBomb Open Data (2.7s)
+Feed snapshots [
+  [
+    1797439450663,
+    [ 'ESPN' ],
+    "401931836 Pens 0 0, 401931554 44' 1 0, 401900852 44' 0 2, 401901985 44' 0 0"
+  ],
+  [
+    1797439471130,
+    [ 'ESPN' ],
+    "401931836 Pens 0 0, 401931554 44' 1 0, 401900852 45' 0 2, 401901985 44' 0 0"
+  ]
+]
+  ok  1 test\browser.spec.ts:4:1 › automatic live updates and keyboard-only navigation (23.6s)
+  ok  7 test\browser.spec.ts:43:1 › all match tabs and charts (5.7s)
+  ok  8 test\browser.spec.ts:77:1 › league, club and filter controls (2.8s)
+  ok  9 test\browser.spec.ts:93:3 › responsive scores, filters and reduced motion 390 (2.1s)
+  ok 10 test\browser.spec.ts:93:3 › responsive scores, filters and reduced motion 768 (1.1s)
+  ok 11 test\browser.spec.ts:118:1 › an outage shows an honest retry state and a retry recovers (2.5s)
+Comparison bar animation { fps: 144, maxInterval: 7 }
+  ok 12 test\browser.spec.ts:127:1 › mobile fixture navigation and match animation timing (3.4s)
+
+  12 passed (42.6s)

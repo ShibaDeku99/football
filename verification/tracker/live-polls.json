@@ -1,0 +1,36 @@
+{
+  "matchId": "401942479",
+  "home": "Club Deportivo Marathón",
+  "away": "Club Deportivo Olimpia",
+  "source": "ESPN",
+  "url": "http://127.0.0.1:3000/api/match?id=401942479",
+  "responses": [
+    {
+      "receivedAt": "2026-12-17T02:49:08.460Z",
+      "clock": "45'+1'",
+      "score": [
+        0,
+        0
+      ],
+      "trackerEvents": 0
+    },
+    {
+      "receivedAt": "2026-12-17T02:49:23.871Z",
+      "clock": "45'+1'",
+      "score": [
+        0,
+        0
+      ],
+      "trackerEvents": 0
+    },
+    {
+      "receivedAt": "2026-12-17T02:49:39.313Z",
+      "clock": "45'+1'",
+      "score": [
+        0,
+        0
+      ],
+      "trackerEvents": 0
+    }
+  ]
+}

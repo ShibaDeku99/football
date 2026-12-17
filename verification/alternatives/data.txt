@@ -1,0 +1,21 @@
+
+> touchline@1.0.0 test
+> tsx --test test/*.test.ts
+
+✔ Published lineups survive an unavailable primary provider and reject unrated values (2158.7778ms)
+✔ Unavailable published maps and ratings keep the labeled fallback independent (960.0972ms)
+✔ Premier League selection matches all eleven FPL point values (1664.406ms)
+✔ A failed primary and rate-limited secondary fall through to actual ESPN fixtures (529.256ms)
+✔ A completed match has real events and coordinates (1974.8411ms)
+✔ eng.1 standings reconcile with the match log (1009.977ms)
+✔ esp.1 standings reconcile with the match log (588.9014ms)
+✔ ger.1 standings reconcile with the match log (906.7434ms)
+✔ Search results resolve to the right team, player and league (8489.6031ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13886.0189

@@ -1,0 +1,29 @@
+
+> touchline@1.0.0 test:browser
+> playwright test --reporter=list
+
+
+Running 7 tests using 1 worker
+
+Feed snapshots [
+  [
+    1797438090273,
+    [ 'ESPN' ],
+    "401931836 109' 0 0, 401900853 90'+2' 1 2, 401900847 76' 2 2, 401931554 21' 0 0, 401900852 21' 0 1, 401901985 21' 0 0"
+  ],
+  [
+    1797438110834,
+    [ 'ESPN' ],
+    "401931836 110' 0 0, 401900853 90'+2' 1 2, 401900847 76' 2 2, 401931554 22' 0 0, 401900852 22' 0 1, 401901985 22' 0 0"
+  ]
+]
+  ok 1 test\browser.spec.ts:4:1 › automatic live updates and keyboard-only navigation (28.6s)
+  ok 2 test\browser.spec.ts:42:1 › all match tabs and charts (7.3s)
+  ok 3 test\browser.spec.ts:76:1 › league, club and filter controls (3.7s)
+  ok 4 test\browser.spec.ts:92:3 › responsive scores, filters and reduced motion 390 (2.0s)
+  ok 5 test\browser.spec.ts:92:3 › responsive scores, filters and reduced motion 768 (1.2s)
+  ok 6 test\browser.spec.ts:117:1 › an outage shows an honest retry state and a retry recovers (2.4s)
+Comparison bar animation { fps: 144, maxInterval: 7 }
+  ok 7 test\browser.spec.ts:126:1 › mobile fixture navigation and match animation timing (4.3s)
+
+  7 passed (50.6s)
